@@ -9,7 +9,6 @@
 - **Visual Artist (VA)**: Adnes
 - **DevOps**: Fakhri
 - **SEO Specialist**: Kevin
-- **Social Media Manager (SM)**: Ferrari
 - **Graphic Designers (GD)**: Dhanco, Melindah
 - **Project Manager (PM)**: Indra
 - **User Experience (UX)**: Harun, Sena
