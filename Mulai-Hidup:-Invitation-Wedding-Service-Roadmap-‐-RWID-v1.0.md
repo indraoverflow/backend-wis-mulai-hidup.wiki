@@ -1,17 +1,41 @@
-#### Overview
+### Overview
 "Mulai Hidup" is an invitation wedding service project under the RWID (Remote Worker Indonesia) community. This wiki outlines the project timeline, objectives, and deliverables.
 
-#### Team Members
+---
+
+### Business Request
+
+As a **Business Owner**, I want to build a business named **Mulai Hidup**, which focuses on providing unique and personalized digital invitations for **syar’i weddings**. The digital invitation service I envision will be similar to a competitor called **invita.id**.
+
+#### Key Features:
+- Users can subscribe for a **monthly fee of IDR 150,000**.
+- During the subscription period, users can create an unlimited number of digital invitations.
+- Users will be able to:
+  - Choose and customize invitation themes.
+  - Edit their details on the selected theme.
+  - Manage their invitations by viewing, editing, and deleting them.
+  
+#### Additional Requirements:
+- A **simple yet elegant logo** that represents the name "Mulai Hidup."
+- **Instagram branding** that highlights digital invitations with a syar’i concept. The primary branding color will be **light blue**.
+
+#### Project Timeline:
+- **Start Date**: 2 September 2024
+- **End Date**: 2 November 2024
+
+---
+
+### Team Members
 ![image](https://github.com/user-attachments/assets/b98c90f2-35e3-4f59-a05b-819d725446c0)
 
-- **Frontend (FE)**: Dian, Ardi
-- **Backend (BE)**: Agiel, Ridho
-- **Visual Artist (VA)**: Adnes
-- **DevOps**: Fakhri
-- **SEO Specialist**: Kevin
-- **Graphic Designers (GD)**: Dhanco, Melindah
-- **Project Manager (PM)**: Indra
-- **User Experience (UX)**: Harun, Sena
+- **Frontend (FE)**: [Dian Prasetyo](https://github.com/dianprsty), [Ardi Rizqi](https://github.com/ArdiRizqiansyah)
+- **Backend (BE)**: [Agiel](https://github.com/fadilahagiel), [Ridho](https://github.com/ridho808)
+- **Visual Artist (VA)**: Adnes Nur
+- **DevOps**: [Fakhri](https://github.com/mfakhriabdillah)
+- **SEO Specialist**: Kevin Christian
+- **Graphic Designers (GD)**: [Dhanco Martias](https://www.linkedin.com/in/martias-ramadani-b84857144/), Melindah
+- **Project Manager (PM)**: [Indra Prasetya](https://www.linkedin.com/in/indraoverflow/)
+- **User Experience (UX)**: Hary Harun Nst, Sena
 - **Social Media (Socmed)**: Hazan
 
 ---
