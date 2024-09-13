@@ -5,7 +5,7 @@
 
 ### Business Request
 
-As a **Business Owner**, I want to build a business named **Mulai Hidup**, which focuses on providing unique and personalized digital invitations for **syar’i weddings**. The digital invitation service I envision will be similar to a competitor called **invita.id**.
+**Business Owner** wants to build a business named **Mulai Hidup**, which focuses on providing unique and personalized digital invitations for **syar’i weddings**. The digital invitation service I envision will be similar to a competitor called **invita.id**.
 
 #### Key Features:
 - Users can subscribe for a **monthly fee of IDR 150,000**.
