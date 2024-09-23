@@ -1,1 +1,1 @@
-Welcome to the backend-wis-mulai-hidup wiki!
+The "Backend Wis Mulai Hidup" project is a backend service designed for managing digital wedding invitations. It includes features like user registration, event management, invitation tracking, and customizable templates. The service is built with a focus on scalability and ease of use, ensuring seamless interaction for both users and event organizers. The project roadmap outlines key development stages, while the Entity Relationship Diagram (ERD) illustrates data flow and system architecture.
